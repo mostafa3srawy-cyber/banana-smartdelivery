@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-12-11",
   "note": "سجل لوجوهات كل أماكن الأقصر في التطبيق. official = SVG رسمي من المستخدم (محوّل PNG 512×512)، generated = لوجو بالاسم على ستايل التطبيق، name-badge = لوجو بالاسم لأماكن الدليل القديمة.",
-  "total": 174,
+  "total": 103,
   "counts": {
     "name-badge": 55,
-    "official": 35,
-    "generated": 84
+    "official": 46,
+    "generated": 2
   },
   "places": [
     {
@@ -642,30 +642,8 @@
       "nameEn": "El Kababgy Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/el-kababgy.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-hussein",
-      "slug": "el-hussein",
-      "name": "مطعم الحسين",
-      "nameEn": "El Hussein Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/el-hussein.png",
       "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-hussein-2",
-      "slug": "el-hussein-2",
-      "name": "الحسين ٢ للأسماك",
-      "nameEn": "El Hussein 2 Seafood Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/el-hussein-2.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -735,34 +713,12 @@
       "layer": "places"
     },
     {
-      "id": "place-stars",
-      "slug": "stars",
-      "name": "مطعم النجوم",
-      "nameEn": "Stars Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/stars.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "merged"
-    },
-    {
       "id": "place-jamboree",
       "slug": "jamboree",
       "name": "جامبوري",
       "nameEn": "Jamboree Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/jamboree.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-new-windsor",
-      "slug": "new-windsor",
-      "name": "مطعم نيو ويندسور",
-      "nameEn": "New Windsor Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/new-windsor.png",
       "logoSource": "official",
       "credit": "لوجو رسمي مقدَّم من صاحب المكان",
       "layer": "places"
@@ -779,56 +735,12 @@
       "layer": "places"
     },
     {
-      "id": "place-nefertari",
-      "slug": "nefertari",
-      "name": "نفرتاري",
-      "nameEn": "Nefertari Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/nefertari.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-khedive",
-      "slug": "khedive",
-      "name": "مطعم الخديوي",
-      "nameEn": "The Khedive Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/khedive.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
       "id": "place-zad",
       "slug": "zad",
       "name": "مطعم زاد",
       "nameEn": "ZAD Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/zad.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-aish-w-malh",
-      "slug": "aish-w-malh",
-      "name": "عيش وملح",
-      "nameEn": "Aish w Malh",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/aish-w-malh.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-la-terrazza",
-      "slug": "la-terrazza",
-      "name": "لا تيرازا",
-      "nameEn": "La Terrazza",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/la-terrazza.png",
       "logoSource": "official",
       "credit": "لوجو رسمي مقدَّم من صاحب المكان",
       "layer": "places"
@@ -851,8 +763,8 @@
       "nameEn": "Steigenberger Thai",
       "category": "مطاعم",
       "file": "assets/luxor/logos/steigenberger-thai.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -878,212 +790,14 @@
       "layer": "places"
     },
     {
-      "id": "place-sunset-lounge",
-      "slug": "sunset-lounge",
-      "name": "صنسِت لاونج",
-      "nameEn": "Sunset Lounge & Terrace",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/sunset-lounge.png",
-      "logoSource": "official",
-      "credit": "https://commons.wikimedia.org/wiki/File:Hilton_Worldwide_logo.svg",
-      "layer": "places"
-    },
-    {
-      "id": "place-silk-road",
-      "slug": "silk-road",
-      "name": "طريق الحرير",
-      "nameEn": "Silk Road",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/silk-road.png",
-      "logoSource": "official",
-      "credit": "https://commons.wikimedia.org/wiki/File:Hilton_Worldwide_logo.svg",
-      "layer": "places"
-    },
-    {
-      "id": "place-rosetta",
-      "slug": "rosetta",
-      "name": "روزيتا",
-      "nameEn": "Rosetta",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/rosetta.png",
-      "logoSource": "official",
-      "credit": "https://commons.wikimedia.org/wiki/File:Hilton_Worldwide_logo.svg",
-      "layer": "places"
-    },
-    {
-      "id": "place-gerdas-garden",
-      "slug": "gerdas-garden",
-      "name": "جيردا جاردن",
-      "nameEn": "Gerda's Garden",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/gerdas-garden.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-snack-time",
-      "slug": "snack-time",
-      "name": "سناك تايم",
-      "nameEn": "Snack Time",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/snack-time.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-restaurant-mohamed",
-      "slug": "restaurant-mohamed",
-      "name": "مطعم محمد",
-      "nameEn": "Restaurant Mohamed",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/restaurant-mohamed.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-maratonga",
-      "slug": "maratonga",
-      "name": "ماراتونجا",
-      "nameEn": "Maratonga Restaurant & Café",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/maratonga.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-sheherazade",
-      "slug": "sheherazade",
-      "name": "مطعم شهرزاد",
-      "nameEn": "Hotel Sheherazade Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/sheherazade.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-saray-el-nile",
-      "slug": "saray-el-nile",
-      "name": "سرايا النيل",
-      "nameEn": "Saray El Nile Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/saray-el-nile.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-nile-view",
-      "slug": "nile-view",
-      "name": "مطعم وكافيه نايل فيو",
-      "nameEn": "Nile View Restaurant & Café",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/nile-view.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-africa",
-      "slug": "africa",
-      "name": "مطعم أفريقيا",
-      "nameEn": "Africa Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/africa.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-paris",
-      "slug": "paris",
-      "name": "مطعم باريس",
-      "nameEn": "Restaurant Paris",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/paris.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-moon",
-      "slug": "moon",
-      "name": "مون كافيه",
-      "nameEn": "Moon Café & Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/moon.png",
-      "logoSource": "official",
-      "credit": "لوجو رسمي مقدَّم من صاحب المكان",
-      "layer": "places"
-    },
-    {
-      "id": "place-little-nile-beach",
-      "slug": "little-nile-beach",
-      "name": "ليتل نايل بيتش",
-      "nameEn": "Little Nile Beach",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/little-nile-beach.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-nile-rose",
-      "slug": "nile-rose",
-      "name": "نايل روز",
-      "nameEn": "Nile Rose Café & Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/nile-rose.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-khan-al-moudira",
-      "slug": "khan-al-moudira",
-      "name": "خان الموديرا",
-      "nameEn": "Khan Al Moudira",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/khan-al-moudira.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-aladdin",
-      "slug": "aladdin",
-      "name": "كافيه ومطعم علاء الدين",
-      "nameEn": "Aladdin Café & Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/aladdin.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-java-zone",
-      "slug": "java-zone",
-      "name": "جافا",
-      "nameEn": "JAVA Drinks & Burger",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/java-zone.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
       "id": "place-golden-mug",
       "slug": "golden-mug",
       "name": "جولدن مج",
       "nameEn": "Golden Mug",
       "category": "كافيهات",
       "file": "assets/luxor/logos/golden-mug.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1093,19 +807,8 @@
       "nameEn": "Mr. Mazaj",
       "category": "كافيهات",
       "file": "assets/luxor/logos/mr-mazaj.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-makany-cafe",
-      "slug": "makany-cafe",
-      "name": "كافيه مكاني",
-      "nameEn": "Makany Café",
-      "category": "كافيهات",
-      "file": "assets/luxor/logos/makany-cafe.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1115,30 +818,8 @@
       "nameEn": "Check Point Luxor",
       "category": "كافيهات",
       "file": "assets/luxor/logos/check-point.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-sunset-cafe",
-      "slug": "sunset-cafe",
-      "name": "صن سِت كافيه",
-      "nameEn": "Sunset Cafe",
-      "category": "كافيهات",
-      "file": "assets/luxor/logos/sunset-cafe.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-tawab",
-      "slug": "el-tawab",
-      "name": "التواب",
-      "nameEn": "El-Tawab Cafe",
-      "category": "كافيهات",
-      "file": "assets/luxor/logos/el-tawab.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1148,30 +829,8 @@
       "nameEn": "Lyna Coffee",
       "category": "كافيهات",
       "file": "assets/luxor/logos/lyna-coffee.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-la-plage",
-      "slug": "la-plage",
-      "name": "لا بلاج",
-      "nameEn": "La Plage Café",
-      "category": "كافيهات",
-      "file": "assets/luxor/logos/la-plage.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-alarabi-coffee",
-      "slug": "alarabi-coffee",
-      "name": "بن العربي",
-      "nameEn": "Alarabi Coffee",
-      "category": "كافيهات",
-      "file": "assets/luxor/logos/alarabi-coffee.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "لوجو من الصفحة الرسمية على فيسبوك: https://www.facebook.com/lynacoffeeonline",
       "layer": "places"
     },
     {
@@ -1181,8 +840,8 @@
       "nameEn": "Mikado Caffe",
       "category": "كافيهات",
       "file": "assets/luxor/logos/mikado.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1203,8 +862,8 @@
       "nameEn": "Hyper Lamar Market",
       "category": "هايبر ماركت",
       "file": "assets/luxor/logos/hyper-lamar.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1214,8 +873,8 @@
       "nameEn": "Kheir Zaman",
       "category": "سوبرماركت",
       "file": "assets/luxor/logos/kheir-zaman.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1225,8 +884,8 @@
       "nameEn": "Al Rayah Market",
       "category": "سوبرماركت",
       "file": "assets/luxor/logos/al-rayah-market.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1236,8 +895,8 @@
       "nameEn": "Abu Auf",
       "category": "سوبرماركت",
       "file": "assets/luxor/logos/abu-auf.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1247,8 +906,8 @@
       "nameEn": "Forty Market",
       "category": "سوبرماركت",
       "file": "assets/luxor/logos/forty-market.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "لوجو من الصفحة الرسمية على فيسبوك: https://www.facebook.com/Fortymarket",
       "layer": "merged"
     },
     {
@@ -1258,52 +917,8 @@
       "nameEn": "Grand Market",
       "category": "سوبرماركت",
       "file": "assets/luxor/logos/grand-market.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-fakher",
-      "slug": "el-fakher",
-      "name": "الفاخر",
-      "nameEn": "El Fakher Market",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/el-fakher.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-corniche-mini-market",
-      "slug": "corniche-mini-market",
-      "name": "ميني ماركت الكورنيش",
-      "nameEn": "Corniche Mini Market",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/corniche-mini-market.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-hamada-market",
-      "slug": "hamada-market",
-      "name": "حمادة ماركت",
-      "nameEn": "Hamada Market",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/hamada-market.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-hagag-market",
-      "slug": "hagag-market",
-      "name": "حجاج ماركت",
-      "nameEn": "Hagag Market",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/hagag-market.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1313,19 +928,8 @@
       "nameEn": "SharkFish Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/shark-fish.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-halqa-fish",
-      "slug": "el-halqa-fish",
-      "name": "مطعم أسماك الحلقة",
-      "nameEn": "El Halqa Fish Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/el-halqa-fish.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1335,19 +939,8 @@
       "nameEn": "El Kobtan Seafood",
       "category": "مطاعم",
       "file": "assets/luxor/logos/el-kobtan.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-shark-fish",
-      "slug": "el-shark-fish",
-      "name": "مطعم أسماك القرش",
-      "nameEn": "El Shark Fish Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/el-shark-fish.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1357,30 +950,8 @@
       "nameEn": "Abu Aya Fish Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/abu-aya-fish.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-captains-seafood",
-      "slug": "captains-seafood",
-      "name": "كابتنز سي فود",
-      "nameEn": "Captain’s Seafood",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/captains-seafood.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-abu-hagar",
-      "slug": "abu-hagar",
-      "name": "مطعم أبو هاجر",
-      "nameEn": "Abu Hagar Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/abu-hagar.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1390,8 +961,8 @@
       "nameEn": "Faskhany El Mansheya",
       "category": "مطاعم",
       "file": "assets/luxor/logos/faskhany-mansheya.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1401,41 +972,8 @@
       "nameEn": "Sea Star Seafood",
       "category": "مطاعم",
       "file": "assets/luxor/logos/sea-star.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-whale-fish",
-      "slug": "whale-fish",
-      "name": "ويل فيش",
-      "nameEn": "Whale Fish Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/whale-fish.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-omda-iskandarani",
-      "slug": "el-omda-iskandarani",
-      "name": "العمدة الإسكندراني",
-      "nameEn": "El Omda El Iskandarani",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/el-omda-iskandarani.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-sadafa-pizza",
-      "slug": "sadafa-pizza",
-      "name": "صدفة بيتزا كافية",
-      "nameEn": "Sadafa Pizza & Cafe",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/sadafa-pizza.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1445,19 +983,8 @@
       "nameEn": "Royal Pizza Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/royal-pizza.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-garrah",
-      "slug": "el-garrah",
-      "name": "بيتز وفطائر الجراح",
-      "nameEn": "El Garrah Pizza & Pastry",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/el-garrah.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1467,8 +994,8 @@
       "nameEn": "Pizza Home Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/pizza-home.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1478,8 +1005,8 @@
       "nameEn": "Quick Pizza Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/quick-pizza.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1489,74 +1016,8 @@
       "nameEn": "Horus Cafe",
       "category": "كافيهات",
       "file": "assets/luxor/logos/horus-cafe.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-mystic-pizza",
-      "slug": "mystic-pizza",
-      "name": "ميستيك بيتزا",
-      "nameEn": "Mystic Pizza Restaurant & Cafe",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/mystic-pizza.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-nile-valley",
-      "slug": "nile-valley",
-      "name": "مطعم نايل فالي",
-      "nameEn": "Nile Valley Hotel & Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/nile-valley.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-malkata-house",
-      "slug": "malkata-house",
-      "name": "ملقطة هاوس",
-      "nameEn": "Malkata House",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/malkata-house.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-sekhmet",
-      "slug": "sekhmet",
-      "name": "سخمت هوتيل ومطعم",
-      "nameEn": "Sekhmet Hotel & Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/sekhmet.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-sayeda-zainab",
-      "slug": "el-sayeda-zainab",
-      "name": "مطعم السيدة زينب",
-      "nameEn": "El Sayeda Zainab Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/el-sayeda-zainab.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-cup-coffee-sunrise",
-      "slug": "cup-coffee-sunrise",
-      "name": "كاب كوفي صنرايز",
-      "nameEn": "Cup Coffee Sunrise",
-      "category": "كافيهات",
-      "file": "assets/luxor/logos/cup-coffee-sunrise.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1566,8 +1027,8 @@
       "nameEn": "Aisha Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/aisha.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1577,85 +1038,8 @@
       "nameEn": "The Lantern Room Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/lantern-room.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-marsam",
-      "slug": "marsam",
-      "name": "مطعم مرسام",
-      "nameEn": "Marsam Hotel Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/marsam.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-african-cuisine",
-      "slug": "african-cuisine",
-      "name": "مطعم المطبخ الأفريقي",
-      "nameEn": "African Cuisine Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/african-cuisine.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-nile-flowers",
-      "slug": "nile-flowers",
-      "name": "مطعم نايل فلاورز",
-      "nameEn": "Nile Flowers Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/nile-flowers.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-happy-habou",
-      "slug": "happy-habou",
-      "name": "مطعم هابي هابو",
-      "nameEn": "Happy Habou Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/happy-habou.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-queen-restaurant",
-      "slug": "queen-restaurant",
-      "name": "مطعم كوين",
-      "nameEn": "Queen Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/queen-restaurant.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-isis-restaurant",
-      "slug": "isis-restaurant",
-      "name": "مطعم إيزيس",
-      "nameEn": "Isis Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/isis-restaurant.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-lotus-cafe",
-      "slug": "lotus-cafe",
-      "name": "لوتس كافيه",
-      "nameEn": "Lotus Cafe",
-      "category": "كافيهات",
-      "file": "assets/luxor/logos/lotus-cafe.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1665,30 +1049,8 @@
       "nameEn": "Bell's Restaurant & Cafe",
       "category": "مطاعم",
       "file": "assets/luxor/logos/bells.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-mamma-leones",
-      "slug": "mamma-leones",
-      "name": "ماما ليونز بيتزا",
-      "nameEn": "Mamma Leone's Pizza",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/mamma-leones.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-ali-baba-market",
-      "slug": "ali-baba-market",
-      "name": "علي بابا ماركت",
-      "nameEn": "Ali Baba Market",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/ali-baba-market.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة (SVG + PNG) مقدَّمة من المستخدم",
       "layer": "places"
     },
     {
@@ -1698,8 +1060,8 @@
       "nameEn": "El Zahraa Market",
       "category": "سوبرماركت",
       "file": "assets/luxor/logos/el-zahraa.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1709,19 +1071,8 @@
       "nameEn": "Seven Day Market",
       "category": "سوبرماركت",
       "file": "assets/luxor/logos/seven-day.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-rabiea",
-      "slug": "el-rabiea",
-      "name": "الربيعة سوبر ماركت",
-      "nameEn": "El Rabiea Supermarket",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/el-rabiea.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1731,41 +1082,8 @@
       "nameEn": "NOUS Market",
       "category": "سوبرماركت",
       "file": "assets/luxor/logos/nous.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-nile-market-wb",
-      "slug": "el-nile-market-wb",
-      "name": "سوق النيل",
-      "nameEn": "El Nile Market",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/el-nile-market-wb.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-el-ngar-market",
-      "slug": "el-ngar-market",
-      "name": "النجار ماركت",
-      "nameEn": "El Ngar Market",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/el-ngar-market.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-ice-supermarket",
-      "slug": "ice-supermarket",
-      "name": "آيس سوبرماركت",
-      "nameEn": "Ice Supermarket & Coffee Shop",
-      "category": "سوبرماركت",
-      "file": "assets/luxor/logos/ice-supermarket.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1786,8 +1104,8 @@
       "nameEn": "Jewel of the Nile Restaurant",
       "category": "مطاعم",
       "file": "assets/luxor/logos/jewel-of-the-nile.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1797,74 +1115,8 @@
       "nameEn": "A Taste of India & Arabia",
       "category": "مطاعم",
       "file": "assets/luxor/logos/taste-of-india.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-mon-vally",
-      "slug": "mon-vally",
-      "name": "مطعم مون فالي",
-      "nameEn": "Restaurant Mon Vally",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/mon-vally.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-nile-panorama",
-      "slug": "nile-panorama",
-      "name": "نايل بانوراما",
-      "nameEn": "Nile Panorama Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/nile-panorama.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-thebes-bar-grill",
-      "slug": "thebes-bar-grill",
-      "name": "ثيبس بار آند جريل",
-      "nameEn": "Thebes Bar & Grill Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/thebes-bar-grill.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-bon-appetit",
-      "slug": "bon-appetit",
-      "name": "بون أبتيت",
-      "nameEn": "Bon appétit",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/bon-appetit.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-carter-house",
-      "slug": "carter-house",
-      "name": "كارتر هاوس",
-      "nameEn": "Carter House Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/carter-house.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-wolf",
-      "slug": "wolf",
-      "name": "مطعم وولف",
-      "nameEn": "Wolf Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/wolf.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     },
     {
@@ -1879,47 +1131,14 @@
       "layer": "places"
     },
     {
-      "id": "place-sunflower",
-      "slug": "sunflower",
-      "name": "مطعم دوار الشمس",
-      "nameEn": "Sunflower Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/sunflower.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-rustic-house",
-      "slug": "rustic-house",
-      "name": "راستيك هاوس",
-      "nameEn": "Rustic House Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/rustic-house.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
-      "id": "place-tut-ankh-amoun",
-      "slug": "tut-ankh-amoun",
-      "name": "مطعم توت عنخ آمون",
-      "nameEn": "Tout Ankh Amoun Restaurant",
-      "category": "مطاعم",
-      "file": "assets/luxor/logos/tut-ankh-amoun.png",
-      "logoSource": "generated",
-      "credit": "",
-      "layer": "places"
-    },
-    {
       "id": "place-arabi-paradise",
       "slug": "arabi-paradise",
       "name": "عربي باراديس",
       "nameEn": "Arabi Paradise",
       "category": "مطاعم",
       "file": "assets/luxor/logos/arabi-paradise.png",
-      "logoSource": "generated",
-      "credit": "",
+      "logoSource": "official",
+      "credit": "نسخة محسّنة من المستخدم",
       "layer": "places"
     }
   ]

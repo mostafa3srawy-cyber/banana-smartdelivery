@@ -75,14 +75,14 @@
 }
 .market-logo img {
   position: absolute;
-  inset: 6px;
-  width: calc(100% - 12px);
-  height: calc(100% - 12px);
+  inset: 4px;
+  width: calc(100% - 8px);
+  height: calc(100% - 8px);
   object-fit: contain;
 }
 /* اللوجو في كارت المتجر بيملا مساحة الصورة */
 .market-card .market-logo {
-  height: 106px;
+  height: 118px;
 }
 .market-card strong {
   font-size: 17px;

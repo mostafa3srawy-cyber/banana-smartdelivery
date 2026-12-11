@@ -232,16 +232,35 @@
     const controls = el('div', null, 'market-controls');
     const search = el('input'); search.type = 'search'; search.placeholder = 'ابحث بالاسم أو الباركود';
     search.setAttribute('aria-label', search.placeholder);
-    const select = el('select'); select.setAttribute('aria-label', 'قسم المنتجات');
-    select.add(new Option('كل الأقسام', ''));
-    for (const group of new Set(rows.map((row) => row.department).filter(Boolean))) select.add(new Option(group, group));
-    controls.append(search, select);
+    controls.append(search);
+    const deptList = [...new Set(rows.map((row) => row.department).filter(Boolean))]
+      .map((name) => [name, rows.filter((row) => row.department === name).length])
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ar'));
+    let dept = deptList.length ? deptList[0][0] : '';
+    const deptTabs = el('div', null, 'market-dept-tabs');
+    deptTabs.setAttribute('role', 'tablist');
+    deptTabs.setAttribute('aria-label', 'أقسام المنتجات');
+    for (const [name, n] of deptList) {
+      const b = button(name + ' · ' + fmt.format(n), () => {
+        dept = name;
+        for (const other of deptTabs.children) {
+          other.classList.toggle('on', other === b);
+          other.setAttribute('aria-selected', String(other === b));
+        }
+        render();
+      }, 'market-dept-tab');
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', String(dept === name));
+      if (dept === name) b.classList.add('on');
+      deptTabs.append(b);
+    }
     const count = el('p', null, 'market-catalog-count'); count.setAttribute('aria-live', 'polite');
     const grid = el('div', null, 'market-product-list');
     function render() {
       grid.replaceChildren();
-      const tokens = searchKey(search.value.trim()).split(/\s+/).filter(Boolean);
-      const matched = rows.filter((row) => (!select.value || row.department === select.value) &&
+      const query = search.value.trim();
+      const tokens = searchKey(query).split(/\s+/).filter(Boolean);
+      const matched = rows.filter((row) => (!dept || query || row.department === dept) &&
         tokens.every((part) => searchKey([row.name, row.barcode, row.catalogueName, row.size].join(' ')).includes(part)));
       count.textContent = fmt.format(matched.length) + ' منتج';
       if (!matched.length) grid.append(el('p', 'مفيش منتجات مطابقة للبحث.', 'market-empty'));
@@ -251,8 +270,7 @@
       }
     }
     search.addEventListener('input', render);
-    select.addEventListener('change', render);
-    wrap.append(title, intro, controls, count, grid);
+    wrap.append(title, intro, controls, deptTabs, count, grid);
     host.append(wrap);
     render();
     return true;

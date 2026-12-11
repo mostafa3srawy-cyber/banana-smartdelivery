@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="chips-bag">
+    <!-- Chips peeking out of open top -->
+    <ellipse cx="150" cy="116" rx="34" ry="22" transform="rotate(-18 150 116)" fill="#FFE066" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="216" cy="100" rx="38" ry="24" transform="rotate(14 216 100)" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="272" cy="126" rx="34" ry="22" transform="rotate(26 272 126)" fill="#FFE066" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Open torn top flaps -->
+    <polygon points="94,132 134,158 176,136 220,162 262,136 306,154 316,132 316,174 94,174" fill="#DCA014" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Main chips bag body -->
+    <path d="M94 146 Q78 288 96 426 H314 Q332 288 316 146 Q260 168 205 152 Q150 168 94 146 Z" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bottom crimp seal -->
+    <polygon points="96,426 118,448 140,428 162,448 184,428 205,448 226,428 248,448 270,428 292,448 314,426" fill="#DCA014" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bold green diagonal stripe & chip circle emblem (no text) -->
+    <path d="M88 264 H322 V344 H88 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="205" cy="304" r="54" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="205" cy="304" rx="34" ry="22" transform="rotate(-15 205 304)" fill="#F6C324" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="broken-biscuit">
+    <!-- Main biscuit with bite/break taken out -->
+    <path d="M356 292 C310 292 272 330 272 376 C272 422 310 456 356 456 C398 456 432 426 438 386 L402 374 L414 344 L388 332 L396 302 C384 295 370 292 356 292 Z" fill="#9A6842" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Inner biscuit rim -->
+    <circle cx="348" cy="378" r="54" fill="none" stroke="#6B4226" stroke-width="5" stroke-dasharray="10 10"/>
+    <!-- Chocolate chips / biscuit dots -->
+    <circle cx="322" cy="348" r="9" fill="#3B2416"/>
+    <circle cx="364" cy="346" r="8" fill="#3B2416"/>
+    <circle cx="316" cy="396" r="8" fill="#3B2416"/>
+    <circle cx="358" cy="404" r="10" fill="#3B2416"/>
+    <circle cx="394" cy="398" r="7" fill="#3B2416"/>
+    <!-- Broken-off triangular piece floating slightly -->
+    <polygon points="414,274 452,298 446,342 414,322" fill="#9A6842" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tiny crumbs -->
+    <circle cx="446" cy="370" r="8" fill="#9A6842" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="430" cy="444" r="6" fill="#9A6842" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

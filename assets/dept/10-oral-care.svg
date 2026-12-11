@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="toothpaste-tube">
+    <!-- Tilted toothpaste tube on right -->
+    <g transform="translate(314 282) rotate(18)">
+      <!-- Crimp end at top -->
+      <rect x="-74" y="-178" width="148" height="32" rx="6" fill="#DCA014" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Tube body -->
+      <path d="M-74 -146 H74 L50 116 H-50 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Yellow & green diagonal stripes on tube -->
+      <polygon points="-64,-44 64,-78 58,-24 -58,10" fill="#F6C324" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <polygon points="-58,10 58,-24 54,18 -54,52" fill="#3E9E56" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Tube cap at bottom -->
+      <rect x="-32" y="116" width="64" height="44" rx="10" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="toothbrush">
+    <!-- Angled toothbrush on left -->
+    <g transform="translate(164 268) rotate(-22)">
+      <!-- Bristles block -->
+      <rect x="-56" y="-182" width="54" height="82" rx="12" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="-54" y1="-156" x2="-4" y2="-156" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="-54" y1="-130" x2="-4" y2="-130" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Toothpaste ribbon sitting on bristles -->
+      <path d="M-66 -184 C-86 -170 -84 -142 -64 -132 C-82 -118 -72 -96 -46 -102 L-38 -116 C-50 -122 -52 -136 -40 -146 C-54 -156 -48 -174 -34 -180 Z" fill="#69C27E" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Brush head & handle -->
+      <rect x="-6" y="-190" width="38" height="388" rx="19" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Non-slip green grip pad -->
+      <rect x="-2" y="24" width="30" height="126" rx="14" fill="#3E9E56" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="6" y1="58" x2="20" y2="58" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+      <line x1="6" y1="86" x2="20" y2="86" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+      <line x1="6" y1="114" x2="20" y2="114" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="fresh-sparkle">
+    <path d="M222 86 L230 106 L250 114 L230 122 L222 142 L214 122 L194 114 L214 106 Z" fill="#F6C324" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

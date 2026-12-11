@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="spray-bottle">
+    <!-- Trigger nozzle & head -->
+    <path d="M126 98 H222 Q238 98 238 114 V134 H182 L166 154 H134 V134 H114 Q106 134 106 122 V112 Q106 98 126 98 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Spray trigger lever -->
+    <path d="M204 134 L224 166" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bottle neck -->
+    <rect x="128" y="154" width="44" height="28" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Ergonomic cleaner bottle body -->
+    <path d="M118 182 H182 L222 254 Q230 270 230 294 V434 Q230 452 212 452 H96 Q78 452 78 434 V294 Q78 264 96 232 Z" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bottle label -->
+    <rect x="96" y="290" width="116" height="92" rx="12" fill="#FFF8E7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Sparkle star on label -->
+    <path d="M154 306 L162 328 L184 336 L162 344 L154 366 L146 344 L124 336 L146 328 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="bucket">
+    <!-- Bucket wire handle -->
+    <path d="M250 284 Q334 190 418 284" fill="none" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Soap bubbles rising above bucket -->
+    <circle cx="304" cy="244" r="22" fill="#D8EFF7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="352" cy="222" r="28" fill="#FFF8E7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="386" cy="254" r="18" fill="#D8EFF7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bucket body -->
+    <path d="M244 282 H424 L402 436 Q400 452 384 452 H284 Q268 452 266 436 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bucket top rim -->
+    <rect x="234" y="268" width="200" height="28" rx="10" fill="#69C27E" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Cream band on bucket -->
+    <path d="M254 344 H414 L408 386 H260 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="scrub-brush">
+    <!-- Compact wooden scrub brush leaning at bottom front -->
+    <!-- Bristles -->
+    <path d="M188 416 H328 V446 Q328 452 320 452 H196 Q188 452 188 446 Z" fill="#FFE066" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="216" y1="416" x2="216" y2="450" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="244" y1="416" x2="244" y2="450" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="272" y1="416" x2="272" y2="450" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="300" y1="416" x2="300" y2="450" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Curved wooden handle back -->
+    <path d="M178 416 Q178 378 218 378 H298 Q338 378 338 416 Z" fill="#9A6842" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

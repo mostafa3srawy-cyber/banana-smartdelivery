@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="cream-jar">
+    <!-- Cream swirl peeking out on top -->
+    <path d="M138 192 Q150 132 214 148 Q246 114 282 146 Q314 156 306 192 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Angled jar lid resting behind/top-left -->
+    <rect x="86" y="106" width="166" height="44" rx="14" transform="rotate(-18 169 128)" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Jar main body -->
+    <path d="M98 192 H346 V358 C346 410 306 446 254 446 H190 C138 446 98 410 98 358 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Jar rim -->
+    <rect x="88" y="178" width="268" height="34" rx="12" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Front label band with green leaf -->
+    <rect x="132" y="256" width="180" height="114" rx="18" fill="#FFE066" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M222 344 C202 324 198 296 222 276 C246 296 242 324 222 344 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="222" y1="286" x2="222" y2="342" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="soap-bar">
+    <!-- Smooth oval soap bar resting in front-right -->
+    <g transform="translate(348 394) rotate(-14)">
+      <rect x="-92" y="-50" width="184" height="100" rx="46" fill="#69C27E" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="-66" y="-28" width="132" height="56" rx="26" fill="#FFF8E7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Highlight shine -->
+      <path d="M-42 -10 H10" stroke="#3E9E56" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <!-- Soap bubbles -->
+    <circle cx="426" cy="306" r="22" fill="#D8EFF7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="394" cy="268" r="14" fill="#FFF8E7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

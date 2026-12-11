@@ -1,0 +1,261 @@
+.live-map {
+  color: var(--ink);
+}
+
+.live-map-toolbar,
+.live-map-meta,
+.live-map-actions,
+.live-map-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.live-map-toolbar {
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 10px;
+}
+
+.live-map-meta {
+  gap: 5px 12px;
+}
+
+.live-map-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  color: var(--brown);
+  background: var(--cream);
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.live-map-status i,
+.live-map-footer i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex: none;
+  background: #a16b17;
+  border-radius: 50%;
+}
+
+.live-map-status[data-tone="live"] {
+  color: #184e29;
+  background: #e5f3e7;
+}
+
+.live-map-status[data-tone="live"] i {
+  background: #268746;
+}
+
+.live-map-status[data-tone="error"] {
+  color: #7c292a;
+  background: #fae5e1;
+}
+
+.live-map-status[data-tone="error"] i {
+  background: #ae4342;
+}
+
+.live-map-last {
+  font-size: 11px;
+}
+
+.live-map-last time {
+  white-space: nowrap;
+}
+
+.live-map-actions {
+  gap: 7px;
+}
+
+.live-map-actions .button {
+  min-height: 42px;
+  padding-inline: 11px;
+  font-size: 12px;
+}
+
+.live-map-follow[aria-pressed="true"] {
+  background: var(--yellow);
+  border-color: #b88b2e;
+}
+
+.live-map-follow img {
+  display: block;
+  object-fit: contain;
+}
+
+.live-map-canvas {
+  position: relative;
+  /* الخريطة جزء من الشاشة، مش الشاشة كلها: بتسيب ملخص الطلب ظاهر فوقها */
+  height: clamp(215px, 38vh, 340px);
+  height: clamp(215px, 38dvh, 340px);
+  overflow: hidden;
+  isolation: isolate;
+  background: #fbf3dd;
+  border: 1px solid #d8c69d;
+  border-radius: 15px;
+}
+
+.live-map-viewport {
+  position: absolute;
+  inset: 0;
+  direction: ltr;
+  background-color: #efeee7;
+  background-image:
+    linear-gradient(to right, #dcdcd0 1px, transparent 1px),
+    linear-gradient(to bottom, #dcdcd0 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.live-map-viewport:focus-visible {
+  outline-offset: -3px;
+  z-index: 1;
+}
+
+.live-map-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 6px;
+  padding: 16px;
+  text-align: center;
+}
+
+.live-map-empty span {
+  display: grid;
+  width: 84px;
+  height: 84px;
+  place-items: center;
+  margin-bottom: 4px;
+  background: var(--yellow);
+  border: 1px solid #deab3b;
+  border-radius: 50%;
+}
+
+.live-map-empty img {
+  display: block;
+  object-fit: contain;
+}
+
+.live-map-empty strong {
+  font-size: clamp(18px, 4vw, 22px);
+}
+
+.live-map-empty p {
+  font-size: 13px;
+}
+
+.live-map-empty-overlay {
+  z-index: 500;
+  inset: 10px 10px auto auto;
+  display: block;
+  width: min(265px, calc(100% - 72px));
+  padding: 7px 9px;
+  color: var(--brown);
+  background: #fffdf7;
+  border: 1px solid #d8c69d;
+  border-radius: 8px;
+  text-align: start;
+  pointer-events: none;
+}
+
+.live-map-empty-overlay span {
+  display: none;
+}
+
+.live-map-empty-overlay strong {
+  font-size: 13px;
+}
+
+.live-map-empty-overlay p {
+  font-size: 11px;
+}
+
+.live-map .leaflet-bar a {
+  width: 42px;
+  height: 42px;
+  color: var(--brown);
+  background: #fffdf7;
+  line-height: 42px;
+}
+
+.live-map .leaflet-bar a:hover {
+  background: var(--cream);
+}
+
+.live-map .leaflet-bar a.leaflet-disabled {
+  color: #756951;
+  background: #f1e9d6;
+}
+
+.live-map-marker {
+  display: grid;
+  place-items: center;
+  background: var(--yellow);
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 2px 7px #4a310759, inset 0 0 0 1px #a45310ad;
+}
+
+.live-map-marker img {
+  display: block;
+  object-fit: contain;
+}
+
+.live-map-tile-warning {
+  position: absolute;
+  z-index: 700;
+  inset: auto 10px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  width: max-content;
+  max-width: calc(100% - 20px);
+  margin-inline: auto;
+  padding: 6px 8px 6px 6px;
+  background: #fffdf7;
+  border: 1px solid #d8c69d;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px #4a31071b;
+  font-size: 12px;
+}
+
+.live-map-tile-warning .button {
+  min-height: 36px;
+  padding-inline: 9px;
+  font-size: 11px;
+}
+
+.live-map-footer {
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 6px 1px 0;
+  font-size: 11px;
+}
+
+.live-map-footer span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.live-map-footer a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .live-map-canvas {
+    height: max(180px, 48vh);
+    height: max(180px, 48dvh);
+  }
+}

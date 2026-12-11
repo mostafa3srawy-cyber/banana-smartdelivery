@@ -1,0 +1,33 @@
+{
+  "name": "بنانا | BANANA",
+  "short_name": "بنانا",
+  "description": "تطبيق بنانا للتوصيل",
+  "lang": "ar-EG",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFD400",
+  "theme_color": "#FFD400",
+  "icons": [
+    {
+      "src": "assets/brand/icon-app-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/icon-app-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/icon-app-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

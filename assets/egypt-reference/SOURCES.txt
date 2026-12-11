@@ -1,0 +1,17 @@
+Carrefour Egypt by ahmedyasseressam. Apache License 2.0. See LICENSE.txt.
+https://www.kaggle.com/datasets/ahmedyasseressam/carrefour-egypt
+Changes: selected identifying fields and observed prices, combined category paths, retained original barcode strings and collection timestamps; EGP from the Egyptian retailer context. No images in the source CSV.
+Seoudi: one historical test observation published by Shelfbright, documented on https://scrape.ly/store/shelfbright/seoudi-scraper . Only product facts included.
+
+إضافات الرصد في 25 نوفمبر 2026
+سعودي: بيانات الكتالوج العام في الأقسام الـ24 المعروضة، مع إزالة التكرار باستخدام SKU وربط اللغتين بنفس الكود. السعر من واجهة المتجر الافتراضية، وقد يختلف حسب الفرع والوقت. الشيفرات الداخلية ليست كلها باركودات.
+https://seoudisupermarket.com/
+https://seoudisupermarket.com/sitemap.xml
+صيدليات سيف: أول 50 صفحة متاحة من قائمة المنتجات العامة وقت الرصد، وفهارس روابط المنتجات العربية والإنجليزية. روابط فهرس الموقع قد تتكرر بين اللغتين ولا تثبت المخزون أو اسم الصنف الرسمي. السعر المرصود هو السعر الأساسي المعروض في بيانات المصدر؛ قد ينطبق خصم.
+https://seif-online.com/en/products
+https://seif-online.com/sitemap_index.xml
+ماكدونالدز مصر: أسماء وروابط بنود المنيو في الصفحتين العربية والإنجليزية، مجمعة حسب مسار البند. المخزون والأسعار غير متاحين في القائمة. قد يكون لبند واحد مساران بلغتين مختلفتين.
+https://mcdonalds.eg/ar/eat/menu/page/Full-menu
+https://mcdonalds.eg/eat/menu/page/Full-menu
+بنانا: لقطة دليل الفروع من الكتالوج العام يوم الرصد. المسودات خاصة بالتاجر. لا تتضمن الحزمة صور التجار الخاصة أو مفاتيحهم.
+https://banana-production-05248f24.up.railway.app/api/catalog

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="oil-bottle">
+    <!-- Small cooking oil bottle in back-right -->
+    <rect x="336" y="72" width="44" height="26" rx="8" fill="#3E9E56" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M342 98 H374 V134 L414 188 Q422 200 422 218 V414 Q422 432 404 432 H312 Q294 432 294 414 V218 Q294 200 302 188 L342 134 Z" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Oil highlight -->
+    <path d="M316 218 V396" stroke="#FFE066" stroke-width="12" stroke-linecap="round"/>
+    <!-- Label with green drop -->
+    <rect x="294" y="254" width="128" height="86" fill="#FFF8E7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M358 272 C358 272 338 298 338 310 C338 321 347 328 358 328 C369 328 378 321 378 310 C378 298 358 272 358 272 Z" fill="#DCA014" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="rice-bag">
+    <!-- Open rice bag on left -->
+    <!-- Rice mound peeking out of open mouth -->
+    <path d="M98 164 Q182 96 266 164 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Individual rice grain dots -->
+    <ellipse cx="152" cy="144" rx="10" ry="5" transform="rotate(-20 152 144)" fill="#EFE0BF"/>
+    <ellipse cx="186" cy="134" rx="10" ry="5" transform="rotate(15 186 134)" fill="#EFE0BF"/>
+    <ellipse cx="216" cy="148" rx="10" ry="5" transform="rotate(-10 216 148)" fill="#EFE0BF"/>
+    <!-- Rolled open top rim of sack -->
+    <path d="M80 158 Q182 182 284 158 L274 196 Q182 216 90 196 Z" fill="#FFE066" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Main rice bag body -->
+    <path d="M90 194 Q68 308 82 426 Q86 448 112 448 H252 Q278 448 282 426 Q296 308 274 194 Z" fill="#EFE0BF" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Green rice-stalk emblem -->
+    <circle cx="182" cy="316" r="56" fill="#F6C324" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M182 350 V282" stroke="#2A753D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M182 332 C164 326 154 314 156 302 C168 302 178 314 182 332 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M182 332 C200 326 210 314 208 302 C196 302 186 314 182 332 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M182 308 C166 300 160 288 164 278 C176 280 182 292 182 308 Z" fill="#69C27E" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M182 308 C198 300 204 288 200 278 C188 280 182 292 182 308 Z" fill="#69C27E" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="sugar-bag">
+    <!-- Compact sugar bag in front-right -->
+    <path d="M276 286 H434 L444 434 Q444 452 426 452 H284 Q266 452 266 434 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Folded top edge -->
+    <rect x="272" y="268" width="166" height="28" rx="8" fill="#3E9E56" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Sugar cubes graphic on front -->
+    <rect x="314" y="346" width="38" height="38" rx="6" fill="#FFE066" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="358" y="356" width="38" height="38" rx="6" fill="#F6C324" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="334" y="314" width="36" height="36" rx="6" fill="#EFE0BF" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

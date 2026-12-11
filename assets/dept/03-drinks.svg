@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="water-bottle">
+    <!-- Bottle cap -->
+    <rect x="132" y="64" width="66" height="34" rx="10" fill="#3E9E56" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Bottle neck -->
+    <path d="M142 98 H188 V126 L228 168 Q236 178 236 194 V434 Q236 452 218 452 H112 Q94 452 94 434 V194 Q94 178 102 168 L142 126 Z" fill="#D8EFF7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Water level shading -->
+    <path d="M104 216 H226 V434 Q226 442 218 442 H112 Q104 442 104 434 Z" fill="#9DD3E8"/>
+    <!-- Banana Yellow bottle label band (no text) -->
+    <rect x="94" y="242" width="142" height="92" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Water wave graphic on label -->
+    <path d="M114 294 Q138 274 165 294 Q192 314 216 294" fill="none" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M126 272 Q146 258 165 272 Q184 286 204 272" fill="none" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    <!-- Vertical bottle highlight -->
+    <line x1="120" y1="186" x2="120" y2="224" stroke="#FFF8E7" stroke-width="10" stroke-linecap="round"/>
+    <line x1="120" y1="354" x2="120" y2="418" stroke="#FFF8E7" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g id="iced-lemon-glass">
+    <!-- Lemon slice tucked on right rim -->
+    <circle cx="386" cy="242" r="46" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="386" cy="242" r="35" fill="#FFF8E7"/>
+    <circle cx="386" cy="242" r="29" fill="#FFE066"/>
+    <line x1="386" y1="213" x2="386" y2="271" stroke="#FFF8E7" stroke-width="5"/>
+    <line x1="357" y1="242" x2="415" y2="242" stroke="#FFF8E7" stroke-width="5"/>
+    <!-- Glass outline -->
+    <path d="M244 238 H402 L384 434 Q382 452 364 452 H282 Q264 452 262 434 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Cold drink fill -->
+    <path d="M256 274 H390 L374 430 Q373 440 362 440 H284 Q273 440 272 430 Z" fill="#D8EFF7"/>
+    <!-- Ice cubes inside -->
+    <rect x="276" y="286" width="44" height="44" rx="10" transform="rotate(-14 298 308)" fill="#FFF8E7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="328" y="302" width="42" height="42" rx="10" transform="rotate(16 349 323)" fill="#FFF8E7" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lemon slice inside glass -->
+    <path d="M286 382 A40 40 0 0 1 362 392 Z" fill="#F6C324" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Mint leaf on top -->
+    <path d="M316 258 C314 226 342 212 362 224 C354 246 336 258 316 258 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Crisp outer glass re-stroke -->
+    <path d="M244 238 H402 L384 434 Q382 452 364 452 H282 Q264 452 262 434 Z" fill="none" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

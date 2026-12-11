@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl" class="launch-pending">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffd400">
+  <meta name="description" content="جرّب السلة الموحدة والبحث الذكي مع بانانا.">
+  <title>بنانا | BANANA</title>
+  <link rel="icon" href="assets/brand/icon-app.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assistant.css">
+  <link rel="stylesheet" href="support-ui.css">
+  <link rel="stylesheet" href="anime.css">
+  <link rel="stylesheet" href="tracking.css">
+  <link rel="stylesheet" href="assets/map/leaflet.css">
+  <link rel="stylesheet" href="live-map.css">
+  <script src="device-android.js"></script>
+  <script defer src="catalog.js"></script>
+  <script defer src="logic.js"></script>
+  <script defer src="assistant-language.js"></script>
+  <script defer src="assistant.js"></script>
+  <script defer src="support-languages.js"></script>
+  <script defer src="support-ui.js"></script>
+  <script defer src="voice-conversation.js"></script>
+  <script defer src="assistant-ui.js"></script>
+  <script defer src="anime.js"></script>
+  <script defer src="tracking.js"></script>
+  <script defer src="assets/map/leaflet.js"></script>
+  <script defer src="live-map.js"></script>
+  <script defer src="service.js"></script>
+  <script defer src="support-service.js"></script>
+  <script defer src="live-tracking.js"></script>
+  <link rel="stylesheet" href="real-products.css">
+  <script defer src="assets/products-real/catalog.js"></script>
+  <script defer src="delivery.js"></script>
+  <script defer src="assets/storefront/brands.js"></script>
+  <script defer src="assets/luxor/luxor-data.js"></script>
+  <script defer src="assets/luxor/luxor-places.js"></script>
+  <script defer src="assets/luxor/luxor-menus.js"></script>
+  <script defer src="assets/luxor/luxor-merge.js"></script>
+  <script defer src="assets/luxor/product-reference-data.js"></script>
+  <script defer src="assets/luxor/master-catalog-data.js"></script>
+  <script defer src="shop-catalog.js"></script>
+  <script defer src="egypt-reference.js"></script>
+  <script defer src="real-products.js"></script>
+  <link rel="stylesheet" href="markets.css">
+  <script defer src="markets.js"></script>
+  <link rel="stylesheet" href="home-catalog.css">
+  <script defer src="dept-tree.js"></script>
+  <script defer src="catalogue-cart.js"></script>
+  <script defer src="home-catalog.js"></script>
+  <script defer src="ui.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M20 12H4m7 7-7-7 7-7"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h7m4 0h5M4 17h3m4 0h9"/><circle cx="13" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-pharmacy" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="3"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2m-6 7h6m-3-3v6"/></symbol>
+    <symbol id="i-profile" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="3.5"/><path d="M4.5 21v-2a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5v2"/></symbol>
+    <symbol id="i-locate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="6.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3.5m0 13V22M2 12h3.5m13 0H22"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="frame header-row">
+      <a class="brand" href="#home" data-view="home" aria-label="بنانا، الرئيسية">
+        <img src="assets/brand/BANANA_Logo_Exact.svg" alt="" class="brand-logo" width="1656" height="580">
+      </a>
+      <button id="location-button" class="location" type="button" data-action="location" aria-haspopup="dialog">
+        <span class="location-pin"><img class="brief-icon" src="assets/brand/icon-pin.png" alt=""></span>
+        <span><small>عنوان التوصيل</small><strong id="location-name">الأقصر، الأقصر</strong></span>
+        <svg class="icon chevron" aria-hidden="true"><use href="#i-chevron"/></svg>
+      </button>
+      <div class="home-header-actions" id="home-header-actions" hidden></div>
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <a href="#home" data-view="home">الرئيسية</a>
+        <a href="#search" data-view="search">البحث</a>
+        <a href="#orders" data-view="orders">طلباتي</a>
+        <a href="#assistant" data-view="assistant">اسأل بنانا</a>
+        <a href="#profile" data-view="profile">حسابي</a>
+      </nav>
+      <a class="header-cart" href="#cart" data-view="cart">
+        <img class="brief-icon" src="assets/brand/icon-cart.png" alt="">
+        <span>السلة</span><b data-cart-count hidden></b>
+      </a>
+    </div>
+  </header>
+
+  <main class="frame" id="main">
+    <section id="browse-view" aria-label="تصفح المنتجات">
+      <section class="hero" id="hero" aria-labelledby="hero-title">
+        <div class="hero-art" id="hero-anime"></div>
+        <div class="hero-content">
+          <h1 id="hero-title">كل اللي نفسك فيه…<br> في تطبيق واحد</h1>
+          <p class="hero-copy">أكلة بتحبها، بقالة وخضار طازة. اطلب من أكتر من متجر في سلة واحدة.</p>
+          <button class="button button-yellow hero-cta" type="button" data-action="browse">اختار القسم <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </section>
+
+      <div id="home-catalog" hidden></div>
+      <h1 class="page-title" id="search-title" tabindex="-1" hidden>البحث</h1>
+      <form class="search-bar" id="search-form" role="search">
+        <img class="brief-icon search-icon" src="assets/brand/icon-search.png" alt="">
+        <input id="query" name="query" type="search" aria-label="ابحث عن منتج أو متجر" placeholder="بتدور على إيه؟ جرّب «طعمية» أو «لاتيه»" autocomplete="off" maxlength="160">
+        <button class="plain-icon" type="button" data-action="clear-search" aria-label="مسح البحث" id="clear-search" hidden><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+        <button class="smart-label" type="button" data-view="assistant" aria-label="اسأل بنانا بالكتابة أو الصوت"><img class="brief-icon" src="assets/brand/icon-sparkle.png" alt=""> اسأل بنانا</button>
+        <button class="filter-toggle" id="filter-toggle" type="button" data-action="filters" aria-label="تصفية حسب السعرات" aria-expanded="false" aria-controls="nutrition-filter">
+          <svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg>
+        </button>
+      </form>
+      <fieldset class="nutrition-filter" id="nutrition-filter" hidden>
+        <legend>السعرات الحرارية للحصة</legend>
+        <div class="filter-pills" id="nutrition-options"></div>
+        <p>تُعرض الأطباق التي تتوفر لها بيانات سعرات تقديرية.</p>
+      </fieldset>
+
+      <section class="category-section" id="categories" aria-labelledby="category-title">
+        <div class="section-heading">
+          <h2 id="category-title" tabindex="-1">الأقسام</h2>
+          <button type="button" class="text-button" data-action="all">عرض الكل <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+        <div class="categories" id="category-list" aria-label="أقسام المنتجات"></div>
+      </section>
+
+      <section class="product-section" id="real-section"><h2>منتجات المتاجر</h2><p id="real-status" role="status"></p><div id="real-products"></div></section>
+      <section class="product-section" aria-labelledby="products-title">
+        <div class="section-heading">
+          <div><h2 id="products-title" tabindex="-1">مختارات بنانا</h2></div>
+          <span id="products-count" class="result-count" role="status"></span>
+        </div>
+        <div class="product-grid" id="products"></div>
+      </section>
+    </section>
+
+    <section id="markets-view" class="page-view market-page" hidden aria-label="اختيار المتجر">
+      <a class="market-back" href="#home">‹ الأقسام</a>
+      <div id="market-content"></div>
+    </section>
+    <section id="cart-view" class="page-view" aria-labelledby="cart-title" hidden>
+      <div class="section-heading view-heading"><h1 class="page-title" id="cart-title" tabindex="-1">سلتك</h1></div>
+      <section id="merchant-basket" hidden></section>
+      <div id="cart-content"></div>
+    </section>
+
+    <section id="orders-view" class="page-view" aria-labelledby="orders-title" hidden>
+      <div class="section-heading view-heading"><h1 class="page-title" id="orders-title" tabindex="-1">طلباتي</h1></div>
+      <div id="order-content"></div>
+    </section>
+
+    <section id="assistant-view" class="page-view" aria-label="مساعد بنانا" hidden>
+      <div id="assistant-content" tabindex="-1"></div>
+    </section>
+
+    <section id="support-view" class="page-view" aria-labelledby="support-title" hidden>
+      <div id="support-content" tabindex="-1"></div>
+    </section>
+
+    <section id="profile-view" class="page-view" aria-labelledby="profile-title" hidden>
+      <div class="section-heading view-heading"><h1 class="page-title" id="profile-title" tabindex="-1">لوحة العميل</h1></div>
+      <div class="customer-dashboard">
+        <section class="dashboard-hero" aria-labelledby="profile-name-title">
+          <div>
+            <h2 id="profile-name-title">أهلًا بيك!</h2>
+            <p>تابع طلباتك وحدّد موقعك من هنا.</p>
+            <button class="button button-outline" type="button" data-action="edit-profile">تعديل الاسم</button>
+          </div>
+          <div class="dashboard-anime" id="profile-anime"></div>
+        </section>
+        <div class="dashboard-stats" id="dashboard-stats" aria-label="ملخص الطلبات"></div>
+        <div class="dashboard-panels">
+          <section class="panel" aria-labelledby="profile-orders-title">
+            <div class="dashboard-panel-heading">
+              <h2 id="profile-orders-title">آخر الطلبات</h2>
+              <a href="#orders" class="text-button" data-view="orders">كل الطلبات <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div id="dashboard-orders"></div>
+          </section>
+          <section class="panel" id="profile-location" aria-labelledby="profile-location-title">
+            <h2 id="profile-location-title" tabindex="-1">الموقع والتوصيل</h2>
+            <div class="dashboard-address">
+              <img class="brief-icon" src="assets/brand/icon-pin.png" alt="">
+              <div><small>منطقة التوصيل التجريبية</small><b id="dashboard-region"></b></div>
+              <button type="button" class="text-button" data-action="location">تغيير</button>
+            </div>
+            <div class="device-location" id="profile-device" aria-live="polite"></div>
+            <div class="connection-box" id="profile-connection">
+              <h3 id="profile-connection-title" tabindex="-1">خادم بنانا</h3>
+              <p class="note" id="profile-connection-state"></p>
+              <button type="button" class="button button-outline" data-action="connection">إعداد الربط</button>
+            </div>
+            <div class="connection-box customer-support">
+              <h3>الدعم ولغة المساعد</h3>
+              <label for="support-locale">لغة بنانا المفضّلة</label>
+              <select id="support-locale"></select>
+              <a class="button button-outline" href="#support" data-view="support">بلاغات الطلبات والاسترداد</a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section id="tracking-view" class="page-view" aria-labelledby="tracking-title" hidden>
+      <div class="section-heading view-heading">
+        <h1 class="page-title" id="tracking-title" tabindex="-1">تتبع الطلب</h1>
+        <a href="#orders" class="text-button" data-view="orders">طلباتي <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div id="tracking-content"></div>
+    </section>
+
+    <footer class="footer"><img class="footer-logo" src="assets/brand/BANANA_Logo_Exact.svg" alt="بنانا" width="1656" height="580"><span>نسخة تجريبية · أسعار الكتالوج المحلي افتراضية</span></footer>
+  </main>
+  <dialog id="real-detail" aria-labelledby="real-name"><button type="button" id="real-close">إغلاق</button><div id="real-body"></div></dialog>
+
+  <nav class="bottom-nav" aria-label="تنقل التطبيق">
+    <a href="#home" data-view="home"><span><img class="brief-icon" src="assets/brand/icon-home.png" alt=""></span>الرئيسية</a>
+    <a href="#search" data-view="search"><span><img class="brief-icon" src="assets/brand/icon-search.png" alt=""></span>البحث</a>
+    <a href="#assistant" data-view="assistant"><span><img class="tab-assistant-avatar" src="assets/brand/icon-app-192.png" alt=""></span>بنانا</a>
+    <a href="#cart" data-view="cart"><span><img class="brief-icon" src="assets/brand/icon-cart.png" alt=""><b data-cart-count hidden></b></span>السلة</a>
+    <a href="#orders" data-view="orders"><span><img class="brief-icon" src="assets/brand/icon-truck.png" alt=""></span>طلباتي</a>
+    <a href="#profile" data-view="profile"><span><svg class="icon" aria-hidden="true"><use href="#i-profile"/></svg></span>حسابي</a>
+  </nav>
+  <dialog id="brand-intro" aria-label="شاشة فتح بنانا">
+    <div class="intro-stage" aria-hidden="true">
+      <div class="intro-motion">
+        <div class="intro-cart">
+          <img class="intro-speed" data-src="assets/brand/launch-speed.webp" alt="" width="1200" height="423">
+          <img data-src="assets/brand/launch-cart.webp" alt="" width="1200" height="423">
+          <img class="intro-wheel intro-wheel-left" data-src="assets/brand/launch-wheel-left.webp" alt="" width="1200" height="423">
+          <img class="intro-wheel intro-wheel-right" data-src="assets/brand/launch-wheel-right.webp" alt="" width="1200" height="423">
+        </div>
+        <img class="intro-wordmark" data-src="assets/brand/launch-name.webp" alt="" width="1200" height="423">
+      </div>
+      <img class="intro-lockup" data-src="assets/brand/BANANA_Logo_Exact.svg" alt="" width="1656" height="580">
+    </div>
+    <button type="button" class="button button-outline intro-skip" data-action="skip-intro">تخطّي</button>
+  </dialog>
+  <dialog id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-handle" aria-hidden="true"></div>
+    <div class="sheet-heading"><h2 id="sheet-title"></h2><button class="plain-icon" type="button" data-action="close" aria-label="إغلاق"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div id="sheet-body"></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>فعّل JavaScript لتصفح منتجات بنانا.</noscript>
+</body>
+</html>

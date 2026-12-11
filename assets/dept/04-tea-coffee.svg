@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="steam">
+    <path d="M162 152 Q146 124 164 98 Q180 74 166 56" fill="none" stroke="#9A6842" stroke-width="10" stroke-linecap="round"/>
+    <path d="M214 146 Q198 118 216 92 Q232 68 218 50" fill="none" stroke="#9A6842" stroke-width="10" stroke-linecap="round"/>
+    <path d="M266 154 Q252 128 268 104" fill="none" stroke="#9A6842" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g id="tea-cup">
+    <!-- Cup handle -->
+    <path d="M326 220 H364 Q404 220 404 268 Q404 318 360 318 H320" fill="none" stroke="#3B2416" stroke-width="30" stroke-linecap="round"/>
+    <path d="M326 220 H364 Q404 220 404 268 Q404 318 360 318 H320" fill="none" stroke="#F6C324" stroke-width="12" stroke-linecap="round"/>
+    <!-- Cup body -->
+    <path d="M84 190 H334 V310 C334 388 282 432 209 432 C136 432 84 388 84 310 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Warm tea band on cup -->
+    <path d="M88 258 H330 V310 C330 330 326 346 320 360 H98 C92 346 88 330 88 310 Z" fill="#F6C324"/>
+    <line x1="86" y1="258" x2="332" y2="258" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="98" y1="360" x2="320" y2="360" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tea liquid oval at rim -->
+    <ellipse cx="209" cy="190" rx="125" ry="26" fill="#6B4226" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Tea bag string & hanging green tag -->
+    <path d="M242 194 Q256 226 256 274" fill="none" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="228,284 256,266 284,284 284,336 228,336" fill="#3E9E56" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="256" cy="306" r="10" fill="#FFF8E7"/>
+    <!-- Saucer base -->
+    <path d="M68 424 Q209 458 350 424 Q336 452 209 452 Q82 452 68 424 Z" fill="#EFE0BF" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="coffee-beans">
+    <!-- Large coffee bean 1 -->
+    <g transform="translate(384 374) rotate(-28)">
+      <ellipse cx="0" cy="0" rx="46" ry="32" fill="#6B4226" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-40 2 Q-10 -12 0 0 Q10 12 40 -2" fill="none" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- Coffee bean 2 -->
+    <g transform="translate(422 426) rotate(22)">
+      <ellipse cx="0" cy="0" rx="40" ry="27" fill="#3B2416" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-34 0 Q-8 -10 0 0 Q8 10 34 0" fill="none" stroke="#EFE0BF" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <!-- Coffee bean 3 -->
+    <g transform="translate(332 428) rotate(12)">
+      <ellipse cx="0" cy="0" rx="34" ry="23" fill="#9A6842" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-28 0 Q-6 -8 0 0 Q6 8 28 0" fill="none" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

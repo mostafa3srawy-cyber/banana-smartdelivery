@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="straw">
+    <path d="M286 196 L326 70 Q330 58 344 58 H392" stroke="#3B2416" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M286 196 L326 70 Q330 58 344 58 H392" stroke="#3E9E56" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="orange-slice-rim">
+    <!-- Orange wheel perched on rim -->
+    <circle cx="152" cy="166" r="68" fill="#F28C28" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="152" cy="166" r="54" fill="#FFF8E7"/>
+    <circle cx="152" cy="166" r="46" fill="#F6C324"/>
+    <!-- Segments -->
+    <line x1="152" y1="120" x2="152" y2="212" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    <line x1="106" y1="166" x2="198" y2="166" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    <line x1="120" y1="134" x2="184" y2="198" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    <line x1="184" y1="134" x2="120" y2="198" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="152" cy="166" r="8" fill="#FFF8E7"/>
+    <!-- Fresh green leaf -->
+    <path d="M148 98 C154 66 188 58 206 78 C192 98 168 104 148 98 Z" fill="#3E9E56" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="juice-glass">
+    <!-- Outer glass body -->
+    <path d="M144 166 H340 L314 434 Q312 452 294 452 H190 Q172 452 170 434 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Orange juice fill inside -->
+    <path d="M158 206 H326 L303 428 Q302 438 292 438 H192 Q182 438 181 428 Z" fill="#F6C324" />
+    <!-- Rich orange bottom half gradient-free flat plane -->
+    <path d="M168 290 H316 L303 428 Q302 438 292 438 H192 Q182 438 181 428 Z" fill="#F28C28" />
+    <!-- Liquid surface wave -->
+    <path d="M158 206 Q200 192 242 206 Q284 220 326 206" fill="#FFE066" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Glass vertical highlight reflection -->
+    <path d="M180 232 L194 406" stroke="#FFF8E7" stroke-width="12" stroke-linecap="round" opacity="0.75"/>
+    <!-- Floating pulp bubbles -->
+    <circle cx="268" cy="264" r="10" fill="#FFE066"/>
+    <circle cx="290" cy="304" r="7" fill="#FFE066"/>
+    <!-- Re-stroke glass rim for crispness -->
+    <path d="M144 166 H340 L314 434 Q312 452 294 452 H190 Q172 452 170 434 Z" fill="none" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="front-orange-wedge">
+    <!-- Small orange half-slice resting in front right -->
+    <path d="M294 452 A76 76 0 0 1 446 452 Z" fill="#F28C28" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M308 446 A62 62 0 0 1 432 446 Z" fill="#FFF8E7"/>
+    <path d="M316 444 A54 54 0 0 1 424 444 Z" fill="#F6C324"/>
+    <line x1="370" y1="444" x2="370" y2="390" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    <line x1="370" y1="444" x2="332" y2="408" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    <line x1="370" y1="444" x2="408" y2="408" stroke="#FFF8E7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M294 452 A76 76 0 0 1 446 452 Z" fill="none" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

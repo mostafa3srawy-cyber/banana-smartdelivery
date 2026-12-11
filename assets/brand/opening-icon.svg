@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="opening-icon" viewBox="0 0 1280 1280" aria-hidden="true">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .opening-icon__wheel, .opening-icon__rim {
+        transform-box: view-box;
+        animation: opening-spin 480ms linear infinite;
+      }
+      .opening-icon__wheel--left, .opening-icon__rim--left { transform-origin: 40% 71.5625%; }
+      .opening-icon__wheel--right, .opening-icon__rim--right { transform-origin: 67.890625% 71.5625%; }
+      .opening-icon__rim { opacity: .72; }
+      .opening-icon__speed { animation: opening-trail 680ms ease-in-out infinite; }
+      .opening-icon__speed--2 { animation-delay: -160ms; }
+      .opening-icon__speed--3 { animation-delay: -320ms; }
+    }
+
+    @keyframes opening-spin {
+      to { transform: rotate(1turn); }
+    }
+    @keyframes opening-trail {
+      0%, 100% { transform: translateX(0); opacity: 1; }
+      48% { transform: translateX(-54px); opacity: .7; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="opening-yellow" x2="0" y2="1">
+      <stop stop-color="#FFD600"/>
+      <stop offset=".62" stop-color="#FFD400"/>
+      <stop offset="1" stop-color="#FFBF0A"/>
+    </linearGradient>
+    <linearGradient id="opening-orange" x2="0" y2="1">
+      <stop stop-color="#FFB000"/>
+      <stop offset="1" stop-color="#FF8B00"/>
+    </linearGradient>
+    <linearGradient id="opening-speed-orange" x2="0" y2="1">
+      <stop stop-color="#FF8000"/>
+      <stop offset="1" stop-color="#FA7600"/>
+    </linearGradient>
+    <linearGradient id="opening-brown" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#762508"/>
+      <stop offset=".6" stop-color="#641900"/>
+      <stop offset="1" stop-color="#571500"/>
+    </linearGradient>
+    <linearGradient id="opening-peel" x1=".15" y1="0" x2=".78" y2=".97">
+      <stop stop-color="#FFC900"/>
+      <stop offset=".42" stop-color="#FFC103"/>
+      <stop offset="1" stop-color="#FFB608"/>
+    </linearGradient>
+    <linearGradient id="opening-peel-lower" x1=".3" y1=".08" x2=".54" y2="1">
+      <stop stop-color="#FFE044"/>
+      <stop offset=".55" stop-color="#FFAE00"/>
+      <stop offset="1" stop-color="#FF7903"/>
+    </linearGradient>
+    <linearGradient id="opening-stem" x2=".55" y2="1">
+      <stop stop-color="#813514"/>
+      <stop offset=".65" stop-color="#672006"/>
+      <stop offset="1" stop-color="#571600"/>
+    </linearGradient>
+    <mask id="opening-wheel-cutouts" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="1280" mask-type="luminance">
+      <path fill="white" d="M0 0h1280v1280H0z"/>
+      <circle cx="512" cy="916" r="65" fill="black"/>
+      <circle cx="869" cy="916" r="65" fill="black"/>
+    </mask>
+  </defs>
+  <rect class="opening-icon__background" width="1280" height="1280" rx="320" fill="url(#opening-yellow)"/>
+  <g class="opening-icon__cart">
+    <path fill="url(#opening-brown)" d="M151 402C155 445 177 468 220 468H378C454 468 485 501 500 571L579 584C570 473 522 407 446 378L408 402Z"/>
+    <rect x="148" y="328" width="300" height="108" rx="54" fill="url(#opening-orange)"/>
+    <path fill="#FFF9CF" d="M186 370C186 354 196 348 210 350L366 353Q377 354 369 362L215 390Q188 395 186 370Z"/>
+    <path fill="url(#opening-stem)" d="M943 363C913 342 911 299 933 272C970 218 1072 239 1133 279C1200 325 1197 385 1128 420C1140 444 1135 463 1129 478Z"/>
+    <g mask="url(#opening-wheel-cutouts)">
+      <path fill="url(#opening-peel-lower)" d="M346 614C333 706 414 810 482 846C696 961 933 912 1055 775C1135 681 1157 566 1129 477C1084 397 1020 361 943 363C883 527 718 639 549 650C467 655 391 627 346 614Z"/>
+      <path fill="url(#opening-peel)" d="M346 614C347 573 391 535 439 551C526 576 570 591 657 571C822 533 912 455 943 363C1016 360 1085 401 1129 477C1111 562 1046 660 969 723C856 816 748 838 625 804C475 762 397 709 346 614Z"/>
+      <path fill="#FFFCF1" d="M429 620C522 674 626 703 724 685C870 667 979 579 1039 477Q1048 462 1047 479C1039 574 934 687 824 725C676 779 532 740 429 620Z"/>
+    </g>
+  </g>
+  <g fill="url(#opening-speed-orange)">
+    <rect class="opening-icon__speed opening-icon__speed--1" x="156" y="561" width="184" height="69" rx="34.5"/>
+    <rect class="opening-icon__speed opening-icon__speed--2" x="82" y="659" width="258" height="70" rx="35"/>
+    <rect class="opening-icon__speed opening-icon__speed--3" x="155" y="757" width="236" height="69" rx="34.5"/>
+  </g>
+  <g fill="url(#opening-brown)" fill-rule="evenodd">
+    <path class="opening-icon__wheel opening-icon__wheel--left" d="M512 789a127 127 0 1 1 0 254a127 127 0 1 1 0-254Zm0 62a65 65 0 1 0 0 130a65 65 0 1 0 0-130Z"/>
+    <path class="opening-icon__wheel opening-icon__wheel--right" d="M869 789a127 127 0 1 1 0 254a127 127 0 1 1 0-254Zm0 62a65 65 0 1 0 0 130a65 65 0 1 0 0-130Z"/>
+  </g>
+  <g fill="none" stroke="#D07A34" stroke-width="8" stroke-linecap="round">
+    <path class="opening-icon__rim opening-icon__rim--left" opacity="0" d="M430 865a96 96 0 0 1 37-34m113 154a96 96 0 0 1-30 20"/>
+    <path class="opening-icon__rim opening-icon__rim--right" opacity="0" d="M787 865a96 96 0 0 1 37-34m113 154a96 96 0 0 1-30 20"/>
+  </g>
+</svg>

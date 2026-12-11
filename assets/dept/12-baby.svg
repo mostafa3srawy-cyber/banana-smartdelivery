@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <g id="baby-bottle">
+    <!-- Feeding bottle on right, gently tilted -->
+    <g transform="translate(336 266) rotate(14)">
+      <!-- Silicone nipple -->
+      <path d="M-22 -148 C-22 -184 22 -184 22 -148 L30 -122 H-30 Z" fill="#FFE066" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Bottle collar ring -->
+      <rect x="-48" y="-122" width="96" height="36" rx="12" fill="#3E9E56" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Bottle body -->
+      <rect x="-56" y="-86" width="112" height="248" rx="30" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Warm milk fill -->
+      <path d="M-46 14 H46 V132 Q46 152 26 152 H-26 Q-46 152 -46 132 Z" fill="#FFE066"/>
+      <!-- Measurement ticks -->
+      <line x1="-54" y1="-34" x2="-20" y2="-34" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="-54" y1="6" x2="-12" y2="6" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="-54" y1="46" x2="-20" y2="46" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="-54" y1="86" x2="-12" y2="86" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Re-stroke bottle outline -->
+      <rect x="-56" y="-86" width="112" height="248" rx="30" fill="none" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="baby-diaper">
+    <!-- Clean folded baby diaper on left-front -->
+    <path d="M68 232 H302 V304 C302 326 270 342 252 380 C244 400 242 426 232 442 H138 C128 426 126 400 118 380 C100 342 68 326 68 304 Z" fill="#FFF8E7" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Top waistband -->
+    <rect x="68" y="232" width="234" height="54" rx="12" fill="#F6C324" stroke="#3B2416" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Side fastening tabs -->
+    <rect x="60" y="242" width="54" height="34" rx="10" fill="#3E9E56" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="256" y="242" width="54" height="34" rx="10" fill="#3E9E56" stroke="#3B2416" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Leg elastic curved seams -->
+    <path d="M84 316 Q134 342 142 436" fill="none" stroke="#DFCAA0" stroke-width="8" stroke-linecap="round"/>
+    <path d="M286 316 Q236 342 228 436" fill="none" stroke="#DFCAA0" stroke-width="8" stroke-linecap="round"/>
+    <!-- Cute small star emblem on front -->
+    <path d="M185 320 L194 340 L216 342 L199 356 L204 378 L185 366 L166 378 L171 356 L154 342 L176 340 Z" fill="#F6C324" stroke="#3B2416" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

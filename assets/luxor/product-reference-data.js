@@ -160,8 +160,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "250 جم",
       "brand": "دومتي",
       "manifestFilename": "04_domty_double_cream_cheese_250g.jpg",
-      "views": [],
-      "sub": "أجبان"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch1-04_01_domty_double_cream_cheese.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "أجبان",
+      "image": "assets/luxor/product-photos/batch1-04_01_domty_double_cream_cheese.jpg"
     },
     {
       "id": "batch1-05",
@@ -214,8 +223,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "250 جم",
       "brand": "عبور لاند",
       "manifestFilename": "07_obour_land_roumi_cheese_250g.jpg",
-      "views": [],
-      "sub": "أجبان"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch1-07_02_obour_land_roumi_cheese.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "أجبان",
+      "image": "assets/luxor/product-photos/batch1-07_02_obour_land_roumi_cheese.jpg"
     },
     {
       "id": "batch1-08",
@@ -268,8 +286,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "8 قطع",
       "brand": "كيري",
       "manifestFilename": "10_kiri_cheese_triangles_8.jpg",
-      "views": [],
-      "sub": "أجبان"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch1-10_03_kiri_triangles_cheese.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "أجبان",
+      "image": "assets/luxor/product-photos/batch1-10_03_kiri_triangles_cheese.jpg"
     },
     {
       "id": "batch1-11",
@@ -280,8 +307,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "16 مربع",
       "brand": "لافاشيه كيري",
       "manifestFilename": "11_la_vache_qui_rit_cheese_squares_16.jpg",
-      "views": [],
-      "sub": "أجبان"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch1-11_04_la_vache_qui_rit_squares.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "أجبان",
+      "image": "assets/luxor/product-photos/batch1-11_04_la_vache_qui_rit_squares.jpg"
     },
     {
       "id": "batch1-12",
@@ -334,8 +370,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "105 جم",
       "brand": "دانون",
       "manifestFilename": "14_danone_strawberry_yogurt_105g.jpg",
-      "views": [],
-      "sub": "ألبان"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch1-14_06_danone_strawberry_yogurt.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "ألبان",
+      "image": "assets/luxor/product-photos/batch1-14_06_danone_strawberry_yogurt.jpg"
     },
     {
       "id": "batch1-16",
@@ -991,7 +1036,7 @@ globalThis.BananaLuxorProductReferences = {
           "height": 1000
         }
       ],
-      "image": "assets/luxor/product-photos/51_al_doha_egyptian_rice_1kg.jpg",
+      "image": "assets/luxor/product-photos/batch2-51_07_el_doha_egyptian_rice.jpg",
       "sub": "مكرونة وأرز"
     },
     {
@@ -1225,8 +1270,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "500 جم",
       "brand": "دايمة",
       "manifestFilename": "63_daima_yellow_lentils_500g.jpg",
-      "views": [],
-      "sub": "معلبات وبرطمانات"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch2-63_09_dayma_yellow_lentils.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "معلبات وبرطمانات",
+      "image": "assets/luxor/product-photos/batch2-63_09_dayma_yellow_lentils.jpg"
     },
     {
       "id": "batch2-64",
@@ -1300,8 +1354,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "20 مكعب",
       "brand": "ماجي",
       "manifestFilename": "67_maggi_chicken_stock_cubes_20.jpg",
-      "views": [],
-      "sub": "صلصات وتوابل"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch3-67_12_maggi_chicken_stock_cubes.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "صلصات وتوابل",
+      "image": "assets/luxor/product-photos/batch3-67_12_maggi_chicken_stock_cubes.jpg"
     },
     {
       "id": "batch3-68",
@@ -1312,8 +1375,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "20 مكعب",
       "brand": "كنور",
       "manifestFilename": "68_knorr_vegetable_stock_cubes_20.jpg",
-      "views": [],
-      "sub": "صلصات وتوابل"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch3-68_11_knorr_veg_stock_cubes.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "صلصات وتوابل",
+      "image": "assets/luxor/product-photos/batch3-68_11_knorr_veg_stock_cubes.jpg"
     },
     {
       "id": "batch3-69",
@@ -1406,7 +1478,16 @@ globalThis.BananaLuxorProductReferences = {
       "size": "60 جم",
       "brand": "إيديتا",
       "manifestFilename": "73_edita_bake_chocolate_60g.jpg",
-      "views": []
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch3-73_13_edita_chocolate_pie.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "image": "assets/luxor/product-photos/batch3-73_13_edita_chocolate_pie.jpg"
     },
     {
       "id": "batch3-74",
@@ -1437,7 +1518,16 @@ globalThis.BananaLuxorProductReferences = {
       "size": "60 جم",
       "brand": "بيك رولز",
       "manifestFilename": "75_bake_rolz_chocolate_60g.jpg",
-      "views": []
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch3-75_14_bake_rolz_chocolate.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "image": "assets/luxor/product-photos/batch3-75_14_bake_rolz_chocolate.jpg"
     },
     {
       "id": "batch3-76",
@@ -1488,7 +1578,16 @@ globalThis.BananaLuxorProductReferences = {
       "size": "60 جم",
       "brand": "شيتوس",
       "manifestFilename": "78_cheetos_cheese_60g.jpg",
-      "views": []
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch3-78_15_cheetos_cheese.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "image": "assets/luxor/product-photos/batch3-78_15_cheetos_cheese.jpg"
     },
     {
       "id": "batch3-79",
@@ -1559,7 +1658,16 @@ globalThis.BananaLuxorProductReferences = {
       "size": "90 جم",
       "brand": "كادبوري",
       "manifestFilename": "82_cadbury_dairy_milk_90g.jpg",
-      "views": []
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch3-82_16_cadbury_dairy_milk.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "image": "assets/luxor/product-photos/batch3-82_16_cadbury_dairy_milk.jpg"
     },
     {
       "id": "batch3-83",
@@ -1730,7 +1838,16 @@ globalThis.BananaLuxorProductReferences = {
       "size": "400 جم",
       "brand": "جرين لاند",
       "manifestFilename": "91_greenland_frozen_okra_400g.jpg",
-      "views": []
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch3-91_17_green_land_frozen_okra.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "image": "assets/luxor/product-photos/batch3-91_17_green_land_frozen_okra.jpg"
     },
     {
       "id": "batch3-92",
@@ -2824,8 +2941,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "280 جم",
       "brand": "دومتي",
       "manifestFilename": "151_domty_mozzarella_280g.jpg",
-      "views": [],
-      "sub": "أجبان"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch6-151_05_domty_shredded_mozzarella.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "أجبان",
+      "image": "assets/luxor/product-photos/batch6-151_05_domty_shredded_mozzarella.jpg"
     },
     {
       "id": "batch6-152",
@@ -2857,8 +2983,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "200 مل",
       "brand": "جود فرانس",
       "manifestFilename": "153_good_france_mayonnaise_200ml.jpg",
-      "views": [],
-      "sub": "صلصات وتوابل"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch6-153_10_good_france_classic_mayo.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "صلصات وتوابل",
+      "image": "assets/luxor/product-photos/batch6-153_10_good_france_classic_mayo.jpg"
     },
     {
       "id": "batch6-154",
@@ -3016,8 +3151,17 @@ globalThis.BananaLuxorProductReferences = {
       "size": "100 جم",
       "brand": "إندومي",
       "manifestFilename": "161_indomie_vegetable_noodles_100g.jpg",
-      "views": [],
-      "sub": "مكرونة وأرز"
+      "views": [
+        {
+          "label": "صورة المنتج",
+          "image": "assets/luxor/product-photos/batch6-161_08_indomie_spicy_veg_jumbo.jpg",
+          "source": "صورة مقدَّمة من صاحب المتجر",
+          "width": 512,
+          "height": 512
+        }
+      ],
+      "sub": "مكرونة وأرز",
+      "image": "assets/luxor/product-photos/batch6-161_08_indomie_spicy_veg_jumbo.jpg"
     },
     {
       "id": "batch6-162",

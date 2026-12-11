@@ -5,7 +5,7 @@
   const el = (tag, text, cls) => { const n = document.createElement(tag); if (text) n.textContent = text; if (cls) n.className = cls; return n; };
   const box = document.querySelector('#checkout');
   if (!box) return;
-  const state = { open: false, busy: false, lastKey: '' };
+  const state = { open: false, busy: false, lastKey: '', result: null };
 
   function shop() { return window.BananaRealProducts && window.BananaRealProducts.shop; }
   function origin() { return window.BananaService ? window.BananaService.origin() : ''; }
@@ -30,7 +30,24 @@
     return [...map.values()];
   }
 
+  function renderDone() {
+    box.hidden = false;
+    box.replaceChildren();
+    const done = el('div', null, 'checkout-done');
+    done.append(el('h2', 'اتسجل طلبك ✅'));
+    for (const row of state.result.codes) {
+      done.append(el('p', row.store + ' · كود الأوردر ' + row.code + ' · ' + money(row.total) + ' ج.م', 'checkout-code'));
+    }
+    done.append(el('p', 'المتجر هيأكد الطلب. احتفظ بكود الأوردر للمتابعة — الدفع كاش عند التسليم.', 'checkout-hint'));
+    const again = el('button', 'اطلب حاجة تانية', 'checkout-submit');
+    again.type = 'button';
+    again.onclick = () => { state.result = null; state.lastKey = ''; render(); };
+    done.append(again);
+    box.append(done);
+  }
+
   function render() {
+    if (state.result) { renderDone(); return; }
     const api = shop();
     const quote = api ? api.quote() : null;
     if (!api || !quote || !quote.count || !origin()) {
@@ -128,15 +145,9 @@
         }
         for (const row of api.quote().rows) api.updateQuantity(row.item.key, -row.count);
         window.dispatchEvent(new Event('banana-basket'));
-        box.replaceChildren();
-        const done = el('div', null, 'checkout-done');
-        done.append(el('h2', 'اتسجل طلبك ✅'));
-        for (const row of codes) {
-          done.append(el('p', row.store + ' · كود الأوردر ' + row.code + ' · ' + money(row.total) + ' ج.م', 'checkout-code'));
-        }
-        done.append(el('p', 'المتجر هيأكد الطلب وهيظهر لك حالة الأوردر في «طلباتي».', 'checkout-hint'));
-        box.append(done);
+        state.result = { codes };
         state.lastKey = '';
+        renderDone();
         window.dispatchEvent(new Event('banana-orders-changed'));
       } catch (error) {
         status.textContent = error && error.status === 400 ? 'راجع بيانات الطلب: ' + (error.message || '') : 'مش عارف أبعت الطلب دلوقتي. جرب تاني.';

@@ -1,11 +1,11 @@
 {
   "updatedAt": "2026-12-11",
   "note": "سجل لوجوهات كل أماكن الأقصر في التطبيق. official = SVG رسمي من المستخدم (محوّل PNG 512×512)، generated = لوجو بالاسم على ستايل التطبيق، name-badge = لوجو بالاسم لأماكن الدليل القديمة.",
-  "total": 103,
+  "total": 125,
   "counts": {
     "name-badge": 55,
     "official": 46,
-    "generated": 2
+    "generated": 24
   },
   "places": [
     {
@@ -1139,6 +1139,248 @@
       "file": "assets/luxor/logos/arabi-paradise.png",
       "logoSource": "official",
       "credit": "نسخة محسّنة من المستخدم",
+      "layer": "places"
+    },
+    {
+      "id": "place-dr-mariam-pharmacy",
+      "slug": "dr-mariam-pharmacy",
+      "name": "صيدلية الدكتورة مريم",
+      "nameEn": "DR Mariam Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/dr-mariam-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-abdin-pharmacies",
+      "slug": "abdin-pharmacies",
+      "name": "صيدليات عابدين",
+      "nameEn": "Abdin Pharmacies",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/abdin-pharmacies.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-el-ezaby-pharmacy",
+      "slug": "el-ezaby-pharmacy",
+      "name": "صيدلية العزبي",
+      "nameEn": "El Ezaby Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/el-ezaby-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-eladly-pharmacy",
+      "slug": "eladly-pharmacy",
+      "name": "صيدلية دكتور العادلي",
+      "nameEn": "Eladly Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/eladly-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-pharmacy-bassam",
+      "slug": "pharmacy-bassam",
+      "name": "صيدلية د/ بسام",
+      "nameEn": "Pharmacy Bassam",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/pharmacy-bassam.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-dr-hany-nader-pharmacy",
+      "slug": "dr-hany-nader-pharmacy",
+      "name": "صيدلية الدكتور هاني نادر",
+      "nameEn": "Dr. Hany Nader Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/dr-hany-nader-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-al-naseh-pharmacy",
+      "slug": "al-naseh-pharmacy",
+      "name": "صيدلية الناصح",
+      "nameEn": "Al Naseh Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/al-naseh-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-dr-hany-pharmacy",
+      "slug": "dr-hany-pharmacy",
+      "name": "صيدلية د. هاني",
+      "nameEn": "Dr. Hany Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/dr-hany-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-khaled-new-pharmacy",
+      "slug": "khaled-new-pharmacy",
+      "name": "صيدلية خالد الجديدة",
+      "nameEn": "Khaled New Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/khaled-new-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-refat-pharmacy",
+      "slug": "refat-pharmacy",
+      "name": "صيدلية رفعت",
+      "nameEn": "Refat Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/refat-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-dr-sallam-pharmacy",
+      "slug": "dr-sallam-pharmacy",
+      "name": "صيدلية دكتور سلام",
+      "nameEn": "Dr. Sallam Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/dr-sallam-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-national-pharmacy",
+      "slug": "national-pharmacy",
+      "name": "الصيدلية الوطنية",
+      "nameEn": "National Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/national-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-el-zulfi-pharmacy",
+      "slug": "el-zulfi-pharmacy",
+      "name": "صيدلية الزلفي",
+      "nameEn": "El Zulfi Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/el-zulfi-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-el-es3af-24-pharmacy",
+      "slug": "el-es3af-24-pharmacy",
+      "name": "صيدلية الإسعاف ٢٤",
+      "nameEn": "El Esaaf 24 Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/el-es3af-24-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-ashraf-pharmacy",
+      "slug": "ashraf-pharmacy",
+      "name": "صيدلية أشرف",
+      "nameEn": "Ashraf Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/ashraf-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-el-mahaba-pharmacy",
+      "slug": "el-mahaba-pharmacy",
+      "name": "صيدلية المحبة",
+      "nameEn": "El Mahaba Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/el-mahaba-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-el-mohamadeya-pharmacy",
+      "slug": "el-mohamadeya-pharmacy",
+      "name": "الصيدلية المحمدية",
+      "nameEn": "El Mohamadeya Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/el-mohamadeya-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-el-mansheya-pharmacy",
+      "slug": "el-mansheya-pharmacy",
+      "name": "صيدلية المنشية",
+      "nameEn": "El Mansheya Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/el-mansheya-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-san-peter-pharmacy",
+      "slug": "san-peter-pharmacy",
+      "name": "صيدلية سان بيتر",
+      "nameEn": "San Peter Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/san-peter-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-el-ferdous-pharmacy",
+      "slug": "el-ferdous-pharmacy",
+      "name": "صيدلية الفردوس د/ سهري",
+      "nameEn": "El Ferdous Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/el-ferdous-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-dr-ahmed-morsy-pharmacy",
+      "slug": "dr-ahmed-morsy-pharmacy",
+      "name": "صيدلية الدكتور أحمد مرسي",
+      "nameEn": "Dr. Ahmed Morsy Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/dr-ahmed-morsy-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
+      "layer": "places"
+    },
+    {
+      "id": "place-el-ragaa-pharmacy",
+      "slug": "el-ragaa-pharmacy",
+      "name": "صيدلية الرجاء",
+      "nameEn": "El Raga Pharmacy",
+      "category": "صيدليات",
+      "file": "assets/luxor/logos/el-ragaa-pharmacy.png",
+      "logoSource": "generated",
+      "credit": "",
       "layer": "places"
     }
   ]

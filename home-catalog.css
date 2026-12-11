@@ -73,3 +73,8 @@ body:has(.catalogue-cartbar:not([hidden])) .market-product-list{padding-block-en
 .catalogue-cart-clear{border:1px solid #e2b9a9;background:#fff1ea;color:#8c3a1c;border-radius:999px;padding:7px 13px;font:inherit;font-size:11px;font-weight:750}
 .catalogue-cart-clear[disabled]{opacity:.5}
 @media(min-width:700px){.home-department .home-art img{width:52px;height:52px}.catalogue-cartbar{inset-inline:auto;right:16px;width:360px}}
+/* أيقونة سلة بنانا */
+.catalogue-cartbar-icon{width:22px;height:22px;flex:none;display:block}
+.catalogue-cart-icon{width:24px;height:24px;flex:none;display:block}
+.catalogue-cart-head{gap:8px}
+.catalogue-cart-head h2{margin-inline-end:auto}

@@ -69,13 +69,16 @@
     const dialog = ensureSheet();
     dialog.replaceChildren();
     const head = el('div', null, 'catalogue-cart-head');
+    const headIcon = el('img', null, 'catalogue-cart-icon');
+    headIcon.src = 'assets/brand/icon-basket.svg';
+    headIcon.alt = '';
     const title = el('h2', 'سلة الكتالوج');
     title.id = 'catalogue-cart-title';
     dialog.setAttribute('aria-labelledby', title.id);
     const close = el('button', 'إغلاق', 'catalogue-cart-close');
     close.type = 'button';
     close.onclick = () => dialog.close();
-    head.append(title, close);
+    head.append(headIcon, title, close);
     dialog.append(head);
     const rows = lines();
     const list = el('div', null, 'catalogue-cart-list');
@@ -123,7 +126,10 @@
     if (b.hidden) return;
     const open = b.querySelector('.catalogue-cartbar-open');
     open.replaceChildren();
-    open.append(el('span', fmt.format(n) + ' صنف في السلة'), el('small', 'السعر عند الفرع'), el('b', 'اعرض السلة'));
+    const barIcon = el('img', null, 'catalogue-cartbar-icon');
+    barIcon.src = 'assets/brand/icon-basket-light.svg';
+    barIcon.alt = '';
+    open.append(barIcon, el('span', fmt.format(n) + ' صنف في السلة'), el('small', 'السعر عند الفرع'), el('b', 'اعرض السلة'));
   }
 
   function button(row) {

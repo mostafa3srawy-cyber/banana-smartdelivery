@@ -320,9 +320,11 @@
     count.setAttribute('aria-live', 'polite');
     const grid = el('div', null, 'market-list');
     let zone = '';
+    let kind = '';
     function render() {
       grid.replaceChildren();
-      const shown = zone ? groups.filter((g) => areaOf(g).includes(zone)) : groups;
+      let shown = zone ? groups.filter((g) => areaOf(g).includes(zone)) : groups;
+      if (kind) shown = shown.filter((g) => cuisineKind(g) === kind);
       count.textContent = fmt.format(shown.length) + ' مكان في ' + categories[category];
       if (!shown.length) grid.append(el('p', 'مفيش أماكن مسجلة في المنطقة دي حاليًا.', 'market-empty'));
       shown.forEach((g, i) =>
@@ -345,6 +347,36 @@
       chips.append(chip('كل المناطق', ''));
       for (const z of zones) chips.append(chip(z + ' · ' + fmt.format(zoneCounts.get(z)), z));
       host.append(chips);
+    }
+    if (category === 'restaurant') {
+      const kindCounts = new Map();
+      for (const g of groups) {
+        const k = cuisineKind(g);
+        kindCounts.set(k, (kindCounts.get(k) || 0) + 1);
+      }
+      const defs = CUISINE_TABS.filter((t) => kindCounts.get(t.id));
+      if (defs.length > 1) {
+        const tabs = el('div', null, 'market-cuisine-tabs');
+        tabs.setAttribute('role', 'tablist');
+        tabs.setAttribute('aria-label', 'أنواع المطاعم');
+        const tab = (label, value) => {
+          const b = button(label, () => {
+            kind = value;
+            for (const other of tabs.children) {
+              other.classList.toggle('on', other === b);
+              other.setAttribute('aria-selected', String(other === b));
+            }
+            render();
+          }, 'market-cuisine-tab');
+          b.setAttribute('role', 'tab');
+          b.setAttribute('aria-selected', String(kind === value));
+          if (kind === value) b.classList.add('on');
+          return b;
+        };
+        tabs.append(tab('الكل · ' + fmt.format(groups.length), ''));
+        for (const d of defs) tabs.append(tab(d.label + ' · ' + fmt.format(kindCounts.get(d.id)), d.id));
+        host.append(tabs);
+      }
     }
     host.append(count, grid);
     if (groups.length) render();
@@ -379,6 +411,27 @@
         }),
       );
     return cached.get(brand.id);
+  }
+  const CUISINE_TABS = [
+    { id: 'grill', label: 'مشويات' },
+    { id: 'fast', label: 'فاست فود' },
+    { id: 'koshary', label: 'كشري' },
+    { id: 'sandwich', label: 'سندوتشات' },
+    { id: 'egyptian', label: 'أكل مصري' },
+    { id: 'fish', label: 'أسماك' },
+    { id: 'cafe', label: 'كافيهات' },
+  ];
+  /* نوع الأكل من حقل cuisine، ولو الحقل فاضي بنستنبطه من اسم المكان.
+     المكان اللي مالوش تصنيف واضح بيتحط «أكل مصري» (افتراض). */
+  function cuisineKind(store) {
+    const text = ((store.cuisine || '') + ' ' + (store.name || '')).toLowerCase();
+    if (/كشري/.test(text)) return 'koshary';
+    if (/سمك|أسماك|اسماك|فسيخ|بحري|جمبري|سي ?فود/.test(text)) return 'fish';
+    if (/كافيه|كوفي|قهوة|كافي/.test(text)) return 'cafe';
+    if (/سندوتش|ساندوتش|شاورما|طعمية|فول/.test(text)) return 'sandwich';
+    if (/برجر|بيتزا|وجبات سريعة|فراخ|بروست|فاست|شاورما|دليفري|حلوان|حلويات|دونتس|باسترى|كيك/.test(text)) return 'fast';
+    if (/مشوي|مشويات|كباب|جريل|باربكيو|مندي/.test(text)) return 'grill';
+    return 'egyptian';
   }
   function matchesCategory(row, cat) {
     if (cat === 'produce') return /fruits|vegetables|خضار|فواكه|فاكهة/i.test(row.category || '');
@@ -610,25 +663,49 @@
       el('p', 'قائمة السلسلة. الأسعار حسب آخر رصد، والتوفر يتأكد من الفرع.', 'market-muted'),
     );
     const controls = el('div', null, 'market-controls'),
-      search = el('input'),
-      sections = el('select');
+      search = el('input');
     search.type = 'search';
     search.value = filter;
     search.placeholder = 'ابحث داخل ' + brand.name;
     search.setAttribute('aria-label', search.placeholder);
-    sections.setAttribute('aria-label', 'أقسام المتجر');
-    sections.add(new Option('كل الأقسام', ''));
-    for (const cat of [...new Set(rows.map(groupName))].sort()) sections.add(new Option(cat, cat));
-    sections.value = section;
-    controls.append(search, sections);
+    controls.append(search);
     host.append(controls);
+    const deptCounts = new Map();
+    for (const row of rows) {
+      const name = groupName(row);
+      deptCounts.set(name, (deptCounts.get(name) || 0) + 1);
+    }
+    const deptList = [...deptCounts.entries()].sort(
+      (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ar'),
+    );
+    if (deptList.length && !deptCounts.has(section)) section = deptList[0][0];
+    const deptTabs = el('div', null, 'market-dept-tabs');
+    deptTabs.setAttribute('role', 'tablist');
+    deptTabs.setAttribute('aria-label', 'أقسام المتجر');
+    for (const [name, n] of deptList) {
+      const b = button(name + ' · ' + fmt.format(n), () => {
+        section = name;
+        page = 0;
+        for (const other of deptTabs.children) {
+          other.classList.toggle('on', other === b);
+          other.setAttribute('aria-selected', String(other === b));
+        }
+        products();
+      }, 'market-dept-tab');
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-selected', String(section === name));
+      if (section === name) b.classList.add('on');
+      deptTabs.append(b);
+    }
+    if (deptList.length > 1) host.append(deptTabs);
     const count = el('small', null, 'market-muted'),
       grid = el('div', null, 'market-product-list'),
       nav = el('div', null, 'market-pages');
     host.append(count, grid, nav);
     function products() {
+      const query = filter.trim();
       const found = BananaEgyptIndex.find(rows, filter).filter(
-        (r) => !section || groupName(r) === section,
+        (r) => !section || query || groupName(r) === section,
       );
       const size = 24,
         start = page * size;
@@ -679,11 +756,6 @@
     }
     search.oninput = () => {
       filter = search.value;
-      page = 0;
-      products();
-    };
-    sections.onchange = () => {
-      section = sections.value;
       page = 0;
       products();
     };

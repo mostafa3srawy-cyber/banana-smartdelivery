@@ -26,6 +26,17 @@
     return delivery.fee === null ? tier+' · التعريفة الأساسية غير مسجلة' : tier+' · '+BananaLogic.formatMoney(delivery.fee);
   }
   let syncDetails;
+  function storeBadge(item) {
+    if (item.type !== 'merchant' || !item.store?.logo) return null;
+    const wrap = element('span');
+    wrap.className = 'store-badge';
+    const img = element('img');
+    img.src = item.origin + item.store.logo;
+    img.alt = item.store.name;
+    img.loading = 'lazy';
+    wrap.append(img, element('span', item.store.name));
+    return wrap;
+  }
   function details(item) {
     syncDetails = null;
     body.replaceChildren();
@@ -48,6 +59,9 @@
     body.append(name);
     if (main) body.append(main,views);
     body.append(element('p',offer(item)));
+    const badge = storeBadge(item);
+    if (badge) body.append(badge);
+    if (item.store?.description) body.append(element('small',item.store.description));
     if (item.description) body.append(element('p',item.description));
     if (item.source) {
       const ref = BananaProductReferences.find(row=>row.id === item.id);
@@ -112,6 +126,8 @@
       const card = element('button');
       card.className = 'real-card';
       card.append(photo(item,item.angles[0]),element('strong',item.name),element('small',offer(item)));
+      const badge = storeBadge(item);
+      if (badge) card.prepend(badge);
       card.onclick = ()=>details(item);
       list.append(card);
     }

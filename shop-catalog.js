@@ -45,7 +45,9 @@
       stock: row.stock,
       availability: row.stock > 0 && row.availability !== 'out_of_stock' ? 'in_stock' : 'out_of_stock',
       updatedAt: validTime(row.updatedAt),
-      store: { id: store.id, name: storeName, area: text(store.area, 120) },
+      store: { id: store.id, name: storeName, area: text(store.area, 120),
+        logo: typeof store.logo === 'string' && /^\/api\/catalog\/stores\/[A-Za-z0-9_-]{1,96}\/logo$/.test(store.logo) ? store.logo : '',
+        description: text(store.description, 300) },
       angles: photoAngles.map((angle) => angles.get(angle)).filter(Boolean),
     };
   }

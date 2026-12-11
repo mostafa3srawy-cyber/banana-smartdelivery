@@ -110,7 +110,7 @@
     }
     if (quote.deliveryFee !== null) wrap.append(element('strong','الإجمالي بالتوصيل · '+BananaLogic.formatMoney(quote.subtotal + quote.deliveryFee)));
     wrap.append(
-      element('p','قائمة للمراجعة. تأكيد الشراء والدفع من المتجر غير متاحين حاليًا.'));
+      element('p', quote.ready ? 'راجع السلة وأكّد الطلب تحت — الدفع كاش عند التسليم.' : 'كمّل بيانات السلة عشان تقدر تأكد الطلب.'));
   }
   function render(next) {
     if (dialog.open) syncDetails?.();
